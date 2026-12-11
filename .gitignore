@@ -1,0 +1,8 @@
+# local Vercel link created by "vercel" CLI
+.vercel/
+# Python caches from tools/
+__pycache__/
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
